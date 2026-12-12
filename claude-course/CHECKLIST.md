@@ -33,7 +33,10 @@ MODEL_NAME = "claude-haiku-5-5"
 
 client = anthropic.Anthropic(api_key=API_KEY)
 
-def get_completion(prompt: str, system_prompt=""):
+def get_completion(prompt: str, system_prompt="", prefill=""):
+    # Newer models don't allow real "prefill", so we ask Claude to start with that text instead
+    if prefill:
+        prompt = prompt + f"\n\nBegin your response with exactly this text: {prefill}"
     message = client.messages.create(
         model=MODEL_NAME,
         max_tokens=2000,
@@ -45,7 +48,9 @@ def get_completion(prompt: str, system_prompt=""):
     return message.content[-1].text
 ```
 
-(No `temperature=` line: the current anthropic package rejects it.)
+Notes:
+- No `temperature=` line: the current anthropic package rejects it.
+- The `prefill` part makes Chapter 5 (and later chapters that use `prefill=`) work with Haiku 5.5.
 
 ## Every lesson: the 2 changes to make in Colab
 
@@ -76,6 +81,8 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `TimeoutException: Requesting secret ... timed out` | Turn on Notebook access in the 🔑 panel and click Grant access when asked |
 | `TypeError: ... unexpected keyword argument 'temperature'` | Delete the `temperature=0.0,` line from the setup cell and run setup again |
 | `_IncompleteInputError: incomplete input` | Quotes don't match — every opening `"` (or `"""`) needs a matching closing one |
+| `TypeError: get_completion() got an unexpected keyword argument 'prefill'` | Use the Course 2 setup cell above (it accepts `prefill`) and run it again |
+| `BadRequestError: ... does not support assistant message prefill` | Newer models can't be prefilled — use the Course 2 setup cell above |
 | `AuthenticationError` | API key missing or wrong — check the 🔑 secret name and Notebook access |
 
 ---
