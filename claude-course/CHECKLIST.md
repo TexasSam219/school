@@ -117,7 +117,7 @@ Folder: https://github.com/anthropics/courses/tree/master/real_world_prompting
 - [ ] 1. Tool Use Overview
 - [ ] 2. Your First Simple Tool
 - [ ] 3. Structured Outputs
-- [ ] 4. Complete Workflow
+- [ x] 4. Complete Workflow
 - [ ] 5. Tool Choice
 - [ ] 6. Chatbot with Multiple Tools
 
