@@ -18,6 +18,35 @@ from anthropic import Anthropic
 client = Anthropic(api_key=userdata.get('ANTHROPIC_API_KEY'))
 ```
 
+## Course 2 setup cell (Prompt Engineering tutorial, chapters 1-9)
+
+Replace the lesson's setup cell (the one with `%store -r`) with this, then run it first:
+
+```python
+%pip install anthropic
+import re
+import anthropic
+from google.colab import userdata
+
+API_KEY = userdata.get('ANTHROPIC_API_KEY')
+MODEL_NAME = "claude-haiku-5-5"
+
+client = anthropic.Anthropic(api_key=API_KEY)
+
+def get_completion(prompt: str, system_prompt=""):
+    message = client.messages.create(
+        model=MODEL_NAME,
+        max_tokens=2000,
+        system=system_prompt,
+        messages=[
+          {"role": "user", "content": prompt}
+        ]
+    )
+    return message.content[-1].text
+```
+
+(No `temperature=` line: the current anthropic package rejects it.)
+
 ## Every lesson: the 2 changes to make in Colab
 
 1. **Load the key** — replace any `load_dotenv` / `os.getenv` cell (or `API_KEY = "your_api_key_here"`) with:
@@ -45,6 +74,8 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `NameError: ... is not defined` | A setup cell wasn't run yet (Colab forgets after you close the tab) — run the cells from the top |
 | `AttributeError: 'ThinkingBlock' ... no attribute 'text'` | Newer models put their thinking first — use `response.content[-1].text` instead of `[0]` |
 | `TimeoutException: Requesting secret ... timed out` | Turn on Notebook access in the 🔑 panel and click Grant access when asked |
+| `TypeError: ... unexpected keyword argument 'temperature'` | Delete the `temperature=0.0,` line from the setup cell and run setup again |
+| `_IncompleteInputError: incomplete input` | Quotes don't match — every opening `"` (or `"""`) needs a matching closing one |
 | `AuthenticationError` | API key missing or wrong — check the 🔑 secret name and Notebook access |
 
 ---
