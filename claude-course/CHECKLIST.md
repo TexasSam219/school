@@ -109,24 +109,30 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 - [x] 8. Avoiding Hallucinations — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/08_Avoiding_Hallucinations.ipynb)
 - [x] 9. Complex Prompts from Scratch — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/09_Complex_Prompts_from_Scratch.ipynb)
 
+Bonus appendix (optional, uses the Course 2 setup cell):
+
+- [ ] 10.1 Chaining Prompts — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.1_Appendix_Chaining%20Prompts.ipynb)
+- [ ] 10.2 Tool Use — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb)
+- [ ] 10.3 Search & Retrieval — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.3_Appendix_Search%20%26%20Retrieval.ipynb)
+
 ## Course 3 — Real World Prompting
 
-- [ ] 1. Prompting Recap
-- [ ] 2. Medical Prompt
-- [ ] 3. Prompt Engineering
-- [ ] 4. Call Summarizer
-- [ ] 5. Customer Support AI
+- [ ] 1. Prompting Recap — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/01_prompting_recap.ipynb)
+- [ ] 2. Medical Prompt — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/02_medical_prompt.ipynb)
+- [ ] 3. Prompt Engineering — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb)
+- [ ] 4. Call Summarizer — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/04_call_summarizer.ipynb)
+- [ ] 5. Customer Support AI — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/05_customer_support_ai.ipynb)
 
 Folder: https://github.com/anthropics/courses/tree/master/real_world_prompting
 
 ## Course 4 — Tool Use
 
-- [ ] 1. Tool Use Overview
-- [ ] 2. Your First Simple Tool
-- [ ] 3. Structured Outputs
-- [ ] 4. Complete Workflow
-- [ ] 5. Tool Choice
-- [ ] 6. Chatbot with Multiple Tools
+- [ ] 1. Tool Use Overview — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/01_tool_use_overview.ipynb)
+- [ ] 2. Your First Simple Tool — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/02_your_first_simple_tool.ipynb)
+- [ ] 3. Structured Outputs — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/03_structured_outputs.ipynb)
+- [ ] 4. Complete Workflow — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/04_complete_workflow.ipynb)
+- [ ] 5. Tool Choice — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/05_tool_choice.ipynb)
+- [ ] 6. Chatbot with Multiple Tools — [open](https://githubtocolab.com/anthropics/courses/blob/master/tool_use/06_chatbot_with_multiple_tools.ipynb)
 
 Folder: https://github.com/anthropics/courses/tree/master/tool_use
 
