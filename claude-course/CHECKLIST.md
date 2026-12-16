@@ -84,6 +84,9 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `TypeError: get_completion() got an unexpected keyword argument 'prefill'` | Use the Course 2 setup cell above (it accepts `prefill`) and run it again |
 | `BadRequestError: ... does not support assistant message prefill` | Newer models can't be prefilled — use the Course 2 setup cell above |
 | `AuthenticationError` | API key missing or wrong — check the 🔑 secret name and Notebook access |
+| `AttributeError: 'ThinkingBlock' object has no attribute 'text'` even with `[-1]` | Claude used all of `max_tokens` thinking. Add `thinking={"type": "disabled"},` after the model line (or raise `max_tokens`) |
+| `TypeError: ... unexpected keyword argument 'event_handler'` | Newer SDK removed it. Loop instead: `async for event in stream:` then check `event.type == "text"` and print `event.text` |
+| `SyntaxError: '(' was never closed` | A `)` got deleted while editing. Every `(` needs its `)` — easiest fix: replace the whole cell |
 
 ---
 
@@ -93,7 +96,7 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 - [x] 2. Messages Format — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/02_messages_format.ipynb)
 - [x] 3. Models — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/03_models.ipynb)
 - [x] 4. Parameters — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/04_parameters.ipynb)
-- [ ] 5. Streaming — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/05_Streaming.ipynb)
+- [ ] 5. Streaming (for this lesson: Find & replace model names, delete `temperature=0,`, add `thinking={"type": "disabled"},`, put `api_key=userdata.get('ANTHROPIC_API_KEY')` in the bottom clients) — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/05_Streaming.ipynb)
 - [ ] 6. Vision (images) — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/06_vision.ipynb)
 
 ## Course 2 — Prompt Engineering Interactive Tutorial
