@@ -90,8 +90,8 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 ## Course 1 — API Fundamentals
 
 - [x] 1. Getting Started — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/01_getting_started.ipynb) — *done Nov 22, 2026, plus exercise (chicken joke!)*
-- [ x] 2. Messages Format — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/02_messages_format.ipynb)
-- [ ] 3. Models — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/03_models.ipynb)
+- [x] 2. Messages Format — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/02_messages_format.ipynb)
+- [x] 3. Models — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/03_models.ipynb)
 - [ ] 4. Parameters — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/04_parameters.ipynb)
 - [ ] 5. Streaming — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/05_Streaming.ipynb)
 - [ ] 6. Vision (images) — [open](https://githubtocolab.com/anthropics/courses/blob/master/anthropic_api_fundamentals/06_vision.ipynb)
