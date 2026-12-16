@@ -87,6 +87,8 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `AttributeError: 'ThinkingBlock' object has no attribute 'text'` even with `[-1]` | Claude used all of `max_tokens` thinking. Add `thinking={"type": "disabled"},` after the model line (or raise `max_tokens`) |
 | `TypeError: ... unexpected keyword argument 'event_handler'` | Newer SDK removed it. Loop instead: `async for event in stream:` then check `event.type == "text"` and print `event.text` |
 | `SyntaxError: '(' was never closed` | A `)` got deleted while editing. Every `(` needs its `)` — easiest fix: replace the whole cell |
+| `FileNotFoundError: ... prompting_images/...` | Add a cell under setup: `!git clone --depth 1 https://github.com/anthropics/courses.git` then `%cd courses/anthropic_api_fundamentals` |
+| `MediaProcessingFailedError ... Could not process image` (Wikipedia link) | Wikipedia blocked the download. Use `1280px` in the link and add `headers={"User-Agent": "ClaudeCourseLearner/1.0 (https://github.com/anthropics/courses)"}` to `httpx.get(...)` |
 
 ---
 
