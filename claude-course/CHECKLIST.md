@@ -89,6 +89,8 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `SyntaxError: '(' was never closed` | A `)` got deleted while editing. Every `(` needs its `)` — easiest fix: replace the whole cell |
 | `FileNotFoundError: ... prompting_images/...` | Add a cell under setup: `!git clone --depth 1 https://github.com/anthropics/courses.git` then `%cd courses/anthropic_api_fundamentals` |
 | `MediaProcessingFailedError ... Could not process image` (Wikipedia link) | Wikipedia blocked the download. Use `1280px` in the link and add `headers={"User-Agent": "ClaudeCourseLearner/1.0 (https://github.com/anthropics/courses)"}` to `httpx.get(...)` |
+| `IndexError: list index out of range` on `response.content[-1]` | Claude sent nothing back. Print `response.stop_reason` to see why |
+| `stop_reason` = `refusal` (answer cut off after `<`) | Prompt asks for `<thinking>` tags — rename them, e.g. `<notes>` |
 
 ---
 
