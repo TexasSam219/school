@@ -52,6 +52,31 @@ Notes:
 - No `temperature=` line: the current anthropic package rejects it.
 - The `prefill` part makes Chapter 5 (and later chapters that use `prefill=`) work with Haiku 5.5.
 
+## Appendix setup cell (Prompt Engineering 10.1, 10.2, 10.3)
+
+The appendix lessons build the whole `messages` list themselves, so `get_completion` just passes it straight through. (Worked out step by step on Dec 17.)
+
+```python
+%pip install anthropic
+import re
+import anthropic
+from google.colab import userdata
+
+API_KEY = userdata.get('ANTHROPIC_API_KEY')
+MODEL_NAME = "claude-haiku-5-5"
+
+client = anthropic.Anthropic(api_key=API_KEY)
+
+def get_completion(messages, system_prompt=""):
+    message = client.messages.create(
+        model=MODEL_NAME,
+        max_tokens=2000,
+        system=system_prompt,
+        messages=messages,
+    )
+    return message.content[-1].text
+```
+
 ## Every lesson: the 2 changes to make in Colab
 
 1. **Load the key** — replace any `load_dotenv` / `os.getenv` cell (or `API_KEY = "your_api_key_here"`) with:
@@ -89,6 +114,7 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 | `SyntaxError: '(' was never closed` | A `)` got deleted while editing. Every `(` needs its `)` — easiest fix: replace the whole cell |
 | `FileNotFoundError: ... prompting_images/...` | Add a cell under setup: `!git clone --depth 1 https://github.com/anthropics/courses.git` then `%cd courses/anthropic_api_fundamentals` |
 | `MediaProcessingFailedError ... Could not process image` (Wikipedia link) | Wikipedia blocked the download. Use `1280px` in the link and add `headers={"User-Agent": "ClaudeCourseLearner/1.0 (https://github.com/anthropics/courses)"}` to `httpx.get(...)` |
+| `BadRequestError: messages.0.content.0.type: Field required` | A list got wrapped inside another list — in the appendix lessons use the Appendix setup cell above |
 | `IndexError: list index out of range` on `response.content[-1]` | Claude sent nothing back. Print `response.stop_reason` to see why |
 | `stop_reason` = `refusal` (answer cut off after `<`) | Prompt asks for `<thinking>` tags — rename them, e.g. `<notes>` |
 
