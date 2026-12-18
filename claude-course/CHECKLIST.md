@@ -151,7 +151,7 @@ Bonus appendix (optional, uses the Course 2 setup cell):
 
 ## Course 3 — Real World Prompting
 
-- [ ] 1. Prompting Recap — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/01_prompting_recap.ipynb)
+- [x] 1. Prompting Recap — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/01_prompting_recap.ipynb)
 - [ ] 2. Medical Prompt — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/02_medical_prompt.ipynb)
 - [ ] 3. Prompt Engineering — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb)
 - [ ] 4. Call Summarizer — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/04_call_summarizer.ipynb)
