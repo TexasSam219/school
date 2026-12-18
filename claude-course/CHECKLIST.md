@@ -54,7 +54,7 @@ Notes:
 
 ## Appendix setup cell (Prompt Engineering 10.1, 10.2, 10.3)
 
-The appendix lessons build the whole `messages` list themselves, so `get_completion` just passes it straight through. (Worked out step by step on Dec 17.)
+The appendix lessons build the whole `messages` list themselves, so `get_completion` just passes it straight through. (Worked out step by step on Dec 17; `stop_sequences` added Dec 18 for 10.2.)
 
 ```python
 %pip install anthropic
@@ -67,12 +67,13 @@ MODEL_NAME = "claude-haiku-5-5"
 
 client = anthropic.Anthropic(api_key=API_KEY)
 
-def get_completion(messages, system_prompt=""):
+def get_completion(messages, system_prompt="", stop_sequences=None):
     message = client.messages.create(
         model=MODEL_NAME,
         max_tokens=2000,
         system=system_prompt,
         messages=messages,
+        stop_sequences=stop_sequences,
     )
     return message.content[-1].text
 ```
