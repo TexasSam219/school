@@ -146,7 +146,7 @@ Also: click **Run anyway** on the warning, then **Copy to Drive** to save your o
 Bonus appendix (optional, uses the Course 2 setup cell):
 
 - [x] 10.1 Chaining Prompts — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.1_Appendix_Chaining%20Prompts.ipynb)
-- [ ] 10.2 Tool Use — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb)
+- [x] 10.2 Tool Use — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.2_Appendix_Tool%20Use.ipynb)
 - [ ] 10.3 Search & Retrieval — [open](https://githubtocolab.com/anthropics/courses/blob/master/prompt_engineering_interactive_tutorial/Anthropic%201P/10.3_Appendix_Search%20%26%20Retrieval.ipynb)
 
 ## Course 3 — Real World Prompting
