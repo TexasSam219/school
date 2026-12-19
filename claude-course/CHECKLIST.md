@@ -153,9 +153,9 @@ Bonus appendix (optional, uses the Course 2 setup cell):
 
 - [x] 1. Prompting Recap — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/01_prompting_recap.ipynb)
 - [x] 2. Medical Prompt — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/02_medical_prompt.ipynb)
-- [ ] 3. Prompt Engineering — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb)
-- [ ] 4. Call Summarizer — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/04_call_summarizer.ipynb)
-- [ ] 5. Customer Support AI — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/05_customer_support_ai.ipynb)
+-  [x] 3. Prompt Engineering — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/03_prompt_engineering.ipynb)
+- [x] 4. Call Summarizer — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/04_call_summarizer.ipynb)
+- [x] 5. Customer Support AI — [open](https://githubtocolab.com/anthropics/courses/blob/master/real_world_prompting/05_customer_support_ai.ipynb)
 
 Folder: https://github.com/anthropics/courses/tree/master/real_world_prompting
 
